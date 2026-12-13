@@ -154,6 +154,8 @@ void Window::onRender()
     // Release all
     vao_.release();
     program_->release();
+
+    update();
 }
 
 void Window::onResize(const size_t width, const size_t height)
