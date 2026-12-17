@@ -15,6 +15,7 @@ set(PROJECT_SOURCES
         main.cpp
         window.cpp
         window.h
+        camera.h
         textures/cat.jpg
 )
 
